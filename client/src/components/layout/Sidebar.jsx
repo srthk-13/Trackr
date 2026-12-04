@@ -33,7 +33,7 @@ function Sidebar() {
       <div className="sidebar-brand">
         <div className="brand-orb" />
         <div>
-          <h1>Beacon</h1>
+          <h1>Trackr</h1>
           <p>Agile Intelligence Hub</p>
         </div>
       </div>

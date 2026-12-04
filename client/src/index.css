@@ -467,7 +467,7 @@ p {
   gap: var(--space-3);
 }
 
-.beacon-card {
+.trackr-card {
   position: relative;
   padding: var(--space-6);
   border: 1px solid var(--border);

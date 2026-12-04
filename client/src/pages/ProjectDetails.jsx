@@ -81,11 +81,11 @@ function ProjectDetails() {
       syncProjectForm(projectData, { force: forceProjectFormSync });
 
       if (projectData?.id) {
-        localStorage.setItem("beacon:lastProjectId", projectData.id);
+        localStorage.setItem("trackr:lastProjectId", projectData.id);
       }
       const activeSprint = sprintData.find((sprint) => sprint.status === "ACTIVE");
       if (activeSprint?.id) {
-        localStorage.setItem("beacon:lastSprintId", activeSprint.id);
+        localStorage.setItem("trackr:lastSprintId", activeSprint.id);
       }
     },
     [projectId, syncProjectForm],

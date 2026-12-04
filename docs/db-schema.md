@@ -1,4 +1,4 @@
-# Database Schema – Beacon
+# Database Schema – Trackr
 
 All models are implemented using Mongoose.
 

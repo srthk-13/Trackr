@@ -38,7 +38,7 @@ function Login() {
     <div className="auth-screen">
       <section className="auth-panel depth-card">
         <header>
-          <p className="eyebrow">Beacon Agile Engine</p>
+          <p className="eyebrow">Trackr Agile Engine</p>
           <h1>Sign in to your workspace</h1>
           <p className="auth-subtext">
             Track sprint health, surface risks, and optimize workload decisions in one place.
@@ -52,7 +52,7 @@ function Login() {
             type="email"
             value={email}
             onChange={(event) => setEmail(event.target.value)}
-            placeholder="manager@beacon.dev"
+            placeholder="manager@trackr.dev"
             required
           />
 
@@ -69,7 +69,7 @@ function Login() {
           {error ? <p className="form-error">{error}</p> : null}
 
           <Button type="submit" variant="primary" size="lg" loading={submitting}>
-            Access Beacon
+            Access Trackr
           </Button>
         </form>
 

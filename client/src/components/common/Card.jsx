@@ -13,7 +13,7 @@ function Card({
   const cardRef = useRef(null);
   const Component = as;
 
-  const classes = ["beacon-card", "depth-card"];
+  const classes = ["trackr-card", "depth-card"];
   if (interactive) {
     classes.push("is-interactive");
   }

@@ -120,7 +120,7 @@ function Sprints() {
               <span className={`badge ${STATUS_META[sprint.status]?.className ?? ""}`}>{statusToLabel(sprint.status)}</span>
               <Link
                 to={`/app/sprints/${sprint.id}`}
-                onClick={() => localStorage.setItem("beacon:lastSprintId", sprint.id)}
+                onClick={() => localStorage.setItem("trackr:lastSprintId", sprint.id)}
                 className="nav-item"
                 style={{ textDecoration: "none" }}
               >

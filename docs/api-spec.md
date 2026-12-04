@@ -1,4 +1,4 @@
-# API Specification – Beacon
+# API Specification – Trackr
 
 Base URL: /api
 

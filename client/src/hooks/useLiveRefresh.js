@@ -4,8 +4,8 @@ import { normalizeLiveChannels } from "../realtime/liveChannels.js";
 
 const DEFAULT_INTERVAL_MS = 30000;
 const DEFAULT_DEBOUNCE_MS = 250;
-const SAME_TAB_EVENT = "beacon:live-refresh";
-const STORAGE_KEY_PREFIX = "beacon:live-refresh:";
+const SAME_TAB_EVENT = "trackr:live-refresh";
+const STORAGE_KEY_PREFIX = "trackr:live-refresh:";
 const streamManagers = new Map();
 
 const getStorageKey = (channel) => `${STORAGE_KEY_PREFIX}${channel}`;
@@ -194,7 +194,7 @@ export function useLiveRefresh(
       }
     };
 
-    const token = window.localStorage.getItem("beacon:auth_token");
+    const token = window.localStorage.getItem("trackr:auth_token");
     const unsubscribeStream =
       token && !token.startsWith("demo-token:")
         ? getStreamManager(token)?.subscribe((payload) => {

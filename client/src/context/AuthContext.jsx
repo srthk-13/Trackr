@@ -2,8 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { authApi } from "../api/axios.js";
 import { AuthContext } from "./auth-context.js";
 
-const TOKEN_STORAGE_KEY = "beacon:auth_token";
-const USER_STORAGE_KEY = "beacon:auth_user";
+const TOKEN_STORAGE_KEY = "trackr:auth_token";
+const USER_STORAGE_KEY = "trackr:auth_user";
 
 const parseStoredUser = () => {
   try {

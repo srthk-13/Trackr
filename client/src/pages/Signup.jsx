@@ -38,7 +38,7 @@ function Signup() {
     <div className="auth-screen">
       <section className="auth-panel depth-card">
         <header>
-          <p className="eyebrow">Beacon Onboarding</p>
+          <p className="eyebrow">Trackr Onboarding</p>
           <h1>Create your workspace account</h1>
           <p className="auth-subtext">Set up your profile to start planning smarter sprints with AI insight.</p>
         </header>

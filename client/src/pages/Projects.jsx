@@ -57,7 +57,7 @@ function Projects() {
     const items = await projectApi.getProjects();
     setProjects(items);
     if (items.length > 0) {
-      localStorage.setItem("beacon:lastProjectId", items[0].id);
+      localStorage.setItem("trackr:lastProjectId", items[0].id);
     }
   }, []);
 

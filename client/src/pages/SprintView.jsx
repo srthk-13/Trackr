@@ -88,10 +88,10 @@ function SprintView() {
       },
     );
     if (sprintData?.id) {
-      localStorage.setItem("beacon:lastSprintId", sprintData.id);
+      localStorage.setItem("trackr:lastSprintId", sprintData.id);
     }
     if (sprintData?.projectId) {
-      localStorage.setItem("beacon:lastProjectId", sprintData.projectId);
+      localStorage.setItem("trackr:lastProjectId", sprintData.projectId);
     }
   }, [sprintId]);
 

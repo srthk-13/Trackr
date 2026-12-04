@@ -147,7 +147,7 @@ function LandingPage() {
             <div className="brand-logo">
               <span className="brand-dot"></span>
             </div>
-            <span className="brand-name">Beacon</span>
+            <span className="brand-name">Trackr</span>
           </div>
           <nav className="main-nav">
             <a href="#features">Features</a>
@@ -175,7 +175,7 @@ function LandingPage() {
               <span className="text-gradient">Optimisation Engine</span>
             </h1>
             <p className="hero-subtitle">
-              Beacon eliminates sprint planning guesswork. Track projects, manage tasks, and let our optimization engine recommend the perfect sprint scope to maximize your team's success probability.
+              Trackr eliminates sprint planning guesswork. Track projects, manage tasks, and let our optimization engine recommend the perfect sprint scope to maximize your team's success probability.
             </p>
             <div className="hero-cta-group">
               <Link to={isAuthenticated ? "/app" : "/signup"} className="btn-primary btn-lg">
@@ -193,7 +193,7 @@ function LandingPage() {
                 <div className="window-controls">
                   <span></span><span></span><span></span>
                 </div>
-                <div className="dashboard-title">Beacon Command Center</div>
+                <div className="dashboard-title">Trackr Command Center</div>
               </div>
               <div className="dashboard-body">
                 <div className="dash-row">
@@ -284,7 +284,7 @@ function LandingPage() {
           <div className="opt-content">
             <h2>The ultimate <span className="text-gradient">Optimization Engine</span></h2>
             <p>
-              Stop guessing how much work fits in a sprint. Beacon analyzes business value, risk factors, urgency, and team capacity to automatically recommend the highest-leverage tasks for your next sprint.
+              Stop guessing how much work fits in a sprint. Trackr analyzes business value, risk factors, urgency, and team capacity to automatically recommend the highest-leverage tasks for your next sprint.
             </p>
             <ul className="opt-list">
               <li><LandingGlyph type="pulse" /> Calculates predicted success probability</li>
@@ -339,7 +339,7 @@ function LandingPage() {
             <div className="brand-logo">
               <span className="brand-dot"></span>
             </div>
-            <span className="brand-name">Beacon</span>
+            <span className="brand-name">Trackr</span>
           </div>
           <div className="footer-links">
             <a href="#features">Features</a>
@@ -349,7 +349,7 @@ function LandingPage() {
           </div>
         </div>
         <div className="footer-bottom">
-          &copy; {new Date().getFullYear()} Beacon. All rights reserved.
+          &copy; {new Date().getFullYear()} Trackr. All rights reserved.
         </div>
       </footer>
     </div>

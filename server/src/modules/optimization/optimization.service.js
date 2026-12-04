@@ -69,7 +69,7 @@ export const buildAiInsights = async (sprintId, optimization = null, analytics =
     narrative,
     recommendedActions,
     riskDrivers,
-    model: "Beacon Heuristic AI",
+    model: "Trackr Heuristic AI",
     generatedAt: new Date().toISOString(),
   };
 };

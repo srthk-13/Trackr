@@ -9,7 +9,7 @@ function ProtectedRoute({ allowedRoles = [] }) {
     return (
       <div className="screen-loader">
         <div className="loader-dot" />
-        <p>Syncing your Beacon workspace...</p>
+        <p>Syncing your Trackr workspace...</p>
       </div>
     );
   }

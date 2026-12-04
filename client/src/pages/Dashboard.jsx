@@ -18,8 +18,8 @@ function Dashboard() {
     const payload = await analyticsApi.getDashboardOverview();
     setOverview(payload);
     if (payload?.activeSprint?.id) {
-      localStorage.setItem("beacon:lastSprintId", payload.activeSprint.id);
-      localStorage.setItem("beacon:lastProjectId", payload.activeSprint.projectId);
+      localStorage.setItem("trackr:lastSprintId", payload.activeSprint.id);
+      localStorage.setItem("trackr:lastProjectId", payload.activeSprint.projectId);
     }
   }, []);
 

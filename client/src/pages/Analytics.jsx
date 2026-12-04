@@ -74,7 +74,7 @@ function Analytics() {
         <div>
           <p className="eyebrow">Analytics Engine</p>
           <h1 className="page-title">Delivery intelligence</h1>
-          <p className="page-subtitle">Velocity, risk, and capacity metrics derived from Beacon&apos;s analytics formulas.</p>
+          <p className="page-subtitle">Velocity, risk, and capacity metrics derived from Trackr&apos;s analytics formulas.</p>
         </div>
       </div>
 

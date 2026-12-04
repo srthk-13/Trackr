@@ -1,8 +1,8 @@
-# Beacon – System Architecture
+# Trackr – System Architecture
 
 ## 1. Overview
 
-Beacon is an AI-driven Agile Optimization Engine built using the MERN stack:
+Trackr is an AI-driven Agile Optimization Engine built using the MERN stack:
 
 - MongoDB (Database)
 - Express.js (Backend API)

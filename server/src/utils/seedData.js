@@ -6,11 +6,11 @@ import User from "../modules/user/user.model.js";
 import Invitation from "../modules/invitation/invitation.model.js";
 
 const usersSeed = [
-  { name: "Sarthak Tiwari", uniqueCode: "BCN-0001", email: "manager@beacon.dev", role: "MANAGER", capacityPerSprint: 28, avatarHue: 189 },
-  { name: "Vatsal Agarwal", uniqueCode: "BCN-0002", email: "vatsal@beacon.dev", role: "DEVELOPER", capacityPerSprint: 24, avatarHue: 18 },
-  { name: "Sparsh Agarwal", uniqueCode: "BCN-0003", email: "sparsh@beacon.dev", role: "DEVELOPER", capacityPerSprint: 22, avatarHue: 36 },
-  { name: "Rudra Gupta", uniqueCode: "BCN-0004", email: "rudra@beacon.dev", role: "DEVELOPER", capacityPerSprint: 20, avatarHue: 212 },
-  { name: "Yatender Kumar", uniqueCode: "BCN-0005", email: "yatender@beacon.dev", role: "QA", capacityPerSprint: 18, avatarHue: 148 },
+  { name: "Sarthak Tiwari", uniqueCode: "BCN-0001", email: "manager@trackr.dev", role: "MANAGER", capacityPerSprint: 28, avatarHue: 189 },
+  { name: "Vatsal Agarwal", uniqueCode: "BCN-0002", email: "vatsal@trackr.dev", role: "DEVELOPER", capacityPerSprint: 24, avatarHue: 18 },
+  { name: "Sparsh Agarwal", uniqueCode: "BCN-0003", email: "sparsh@trackr.dev", role: "DEVELOPER", capacityPerSprint: 22, avatarHue: 36 },
+  { name: "Rudra Gupta", uniqueCode: "BCN-0004", email: "rudra@trackr.dev", role: "DEVELOPER", capacityPerSprint: 20, avatarHue: 212 },
+  { name: "Yatender Kumar", uniqueCode: "BCN-0005", email: "yatender@trackr.dev", role: "QA", capacityPerSprint: 18, avatarHue: 148 },
 ];
 
 export const seedDatabase = async () => {
@@ -19,13 +19,13 @@ export const seedDatabase = async () => {
     return;
   }
 
-  const passwordHash = await bcrypt.hash("beacon-demo", 10);
+  const passwordHash = await bcrypt.hash("trackr-demo", 10);
   const createdUsers = await User.insertMany(usersSeed.map((user) => ({ ...user, passwordHash })));
   const byCode = Object.fromEntries(createdUsers.map((user) => [user.uniqueCode, user]));
 
   const projects = await Project.insertMany([
     {
-      name: "Beacon Core Intelligence",
+      name: "Trackr Core Intelligence",
       description: "Sprint optimization and predictive analytics engine for cross-functional agile teams.",
       status: "ACTIVE",
       startDate: new Date("2026-02-10"),

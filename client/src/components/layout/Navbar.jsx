@@ -99,7 +99,7 @@ function Navbar() {
         <div className="user-pill">
           <span className="avatar-badge">{initials}</span>
           <div>
-            <strong>{user?.name ?? "Beacon User"}</strong>
+            <strong>{user?.name ?? "Trackr User"}</strong>
             <p>
               {user?.role ?? "MANAGER"} | ID: {user?.uniqueCode ?? "N/A"}
             </p>

@@ -126,12 +126,12 @@ function Backlog() {
     setProject(selectedProject);
 
     if (selectedProject?.id) {
-      localStorage.setItem("beacon:lastProjectId", selectedProject.id);
+      localStorage.setItem("trackr:lastProjectId", selectedProject.id);
     }
 
     const activeSprint = selectedProject?.sprints?.find((sprint) => sprint.status === "ACTIVE");
     if (activeSprint?.id) {
-      localStorage.setItem("beacon:lastSprintId", activeSprint.id);
+      localStorage.setItem("trackr:lastSprintId", activeSprint.id);
     }
 
     const optimizationData = activeSprint ? await optimizationApi.optimizeSprint(activeSprint.id) : null;
@@ -338,8 +338,8 @@ function Backlog() {
     try {
       setError("");
       await taskApi.updateTask(task.id, { sprintId, status: "TODO" });
-      localStorage.setItem("beacon:lastProjectId", task.projectId);
-      localStorage.setItem("beacon:lastSprintId", sprintId);
+      localStorage.setItem("trackr:lastProjectId", task.projectId);
+      localStorage.setItem("trackr:lastSprintId", sprintId);
       await loadBacklog();
     } catch (taskError) {
       setError(getApiErrorMessage(taskError, "Could not plan this story into sprint."));
