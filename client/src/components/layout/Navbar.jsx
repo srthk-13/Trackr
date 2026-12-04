@@ -5,6 +5,7 @@ import Button from "../common/Button.jsx";
 import { useAuth } from "../../hooks/useAuth.js";
 import { useLiveRefresh } from "../../hooks/useLiveRefresh.js";
 import { buildUserChannel, LIVE_CHANNELS } from "../../realtime/liveChannels.js";
+import { useTheme } from "../../context/useTheme.js";
 
 const formatPathPart = (part) =>
   part
@@ -16,6 +17,7 @@ function Navbar() {
   const navigate = useNavigate();
   const location = useLocation();
   const { user, logout } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const [pendingInvites, setPendingInvites] = useState(0);
 
   const crumbs = useMemo(() => {
@@ -93,6 +95,19 @@ function Navbar() {
       </div>
 
       <div className="topbar-actions">
+        <button
+          className="theme-toggle"
+          type="button"
+          onClick={toggleTheme}
+          aria-pressed={theme === "light"}
+          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+          title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+        >
+          <span className="theme-toggle-icon" aria-hidden="true">
+            {theme === "dark" ? "☾" : "☀"}
+          </span>
+          <span>{theme === "dark" ? "Dark" : "Light"}</span>
+        </button>
         <Button as={Link} to="/app/invitations" variant="ghost" size="sm">
           Invites {pendingInvites > 0 ? `(${pendingInvites})` : ""}
         </Button>

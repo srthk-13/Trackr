@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import AppRoutes from "./routes/AppRoutes.jsx";
+import { ThemeProvider } from "./context/ThemeContext.jsx";
 
 function App() {
   useEffect(() => {
@@ -26,7 +27,11 @@ function App() {
     };
   }, []);
 
-  return <AppRoutes />;
+  return (
+    <ThemeProvider>
+      <AppRoutes />
+    </ThemeProvider>
+  );
 }
 
 export default App;
